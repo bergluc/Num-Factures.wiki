@@ -1,6 +1,8 @@
 # Documentation de la solution
 
 ## Script Powershell
+### Configuration du serveur
+`PS> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine`
 ### Script de numérisation et copie de fichiers
 ### Script de nettoyage de l'historique
 ## Tâches planifiées
