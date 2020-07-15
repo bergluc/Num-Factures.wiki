@@ -1,6 +1,8 @@
 # Documentation de la solution
 
 ## Script Powershell
+### Script de numérisation et copie de fichiers
+### Script de nettoyage de l'historique
 ## Tâches planifiées
 ## Configuration des imprimantes
 ### Configuration pour Toshiba e-Studio 357
@@ -20,4 +22,11 @@
 
 ## Nomenclature et indexation du dossier de recherche
 ## Logiciel de numérisation - Tesseract
+### Version installée
+
+    tesseract-ocr-w64-setup-v5.0.0-alpha.20200328.exe (64 bit)
+
+**Note de l'éditeur pour l'installateur Windows :**
+
+`We don't provide an installer for Tesseract 4.1.0 because we think that the latest version 5.0.0-alpha is better for most Windows users in many aspects (functionality, speed, stability). Version 4.1 is only needed for people who develop software based on the Tesseract API and who need 100 % API compatibility with version 4.0.`
 
