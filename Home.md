@@ -14,6 +14,9 @@
 1. Créer un modèle en cliquant sur une case grise
 1. Cocher les cases **Scanner** et **Enreg. comme fichier** et cliquer sur le bouton **Agent sélectionné**
 1. Ajuster la configuration par les valeurs surlignées sur la capture d'écran suivante en cliquant sur les boutons Configurer **Enreg. comme fichier** et **Configurer la numérisation**
+
+[Capture de l'écran de configuration du Toshiba e-Studio 357](https://github.com/bergluc/Num-Factures/blob/master/Capture%20%C3%A9cran%20Toshiba%20e-Studio%20357.png)
+
 1. Cliquer sur **Enregistrer** pour sauvegarder le modèle
 ## Nomenclature et indexation du dossier de recherche
 ## Logiciel de numérisation - Tesseract
