@@ -20,7 +20,7 @@
 1. Ajuster la configuration par les valeurs surlignées sur la capture d'écran en cliquant sur les boutons **Paramètres du panneau**, **Configurer Enreg. comme fichier** puis **Configurer la numérisation**
 1. Cliquer sur **Enregistrer** pour sauvegarder le modèle
 
-[Capture de l'écran de configuration du Toshiba e-Studio 357](https://github.com/bergluc/Num-Factures/blob/master/Capture%20%C3%A9cran%20Toshiba%20e-Studio%20357.png)
+![Capture de l'écran de configuration du Toshiba e-Studio 357](https://github.com/bergluc/Num-Factures/blob/master/Config_Toshiba_e-Studio357.png)
 
 ## Nomenclature et indexation du dossier de recherche
 ### Indexation des fichiers
