@@ -22,13 +22,12 @@
 
 ![Capture de l'écran de configuration du Toshiba e-Studio 357](https://github.com/bergluc/Num-Factures/blob/master/Config_Toshiba_e-Studio357.png)
 
-## Nomenclature et indexation du dossier de recherche
-### Indexation des fichiers
-1. Clic droit sur le dossier à indexer, puis Propriété
-1. Sélectionner Onglet général, puis cliquer sur le bouton Avancé
-1. Cocher la case Autoriser l'indexation du contenu de ce fichier en plus des propriété de fichier
-1. Sélectionner pour le dossier et les sous-dossiers
-1. Cliquer sur Appliquer et OK
+## Nomenclature et recherche de fichiers
+### Nomenclature
+À documenter.
+### Recherche de fichiers
+Le logiciel **Agent Ransack** sera utilisé pour la recherche dans le répertoire. Il est gratuit autant pour l'utilisation personnelle que commerciale (https://www.mythicsoft.com/agentransack/).
+
 ## Logiciel de numérisation - Tesseract
 ### Version installée
 
