@@ -1,6 +1,6 @@
 # Documentation de la solution
 
-## Script Powershell
+## Scripts Powershell
 ### Configuration du serveur
 `PS> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine`
 ### Script de numérisation et copie de fichiers
@@ -11,6 +11,7 @@
 ### Script de nettoyage de l'historique
 À faire
 ### Tâches planifiées
+À faire
 ## Configuration des imprimantes
 ### Configuration pour Toshiba e-Studio 357
 1. Aller sur la page de configuration
@@ -29,8 +30,12 @@
 
 ## Nomenclature et recherche de fichiers
 ### Nomenclature
-- Année
--- Installation
+#### Dossiers
+- Année (année en cours lors du traitement)
+  - Installation (en fonction de la localisation du copieur - Fichier CSV des imprimantes)
+#### Fichiers
+{Installation}_{Imprimante}_{AAAAMMJJ_HHMMSSSS}{Nom du fichier TIF}.pdf
+
 ### Recherche de fichiers
 Le logiciel **Agent Ransack** sera utilisé pour la recherche dans le répertoire. Il est gratuit autant pour l'utilisation personnelle que commerciale (https://www.mythicsoft.com/agentransack/).
 
