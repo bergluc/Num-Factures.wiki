@@ -34,7 +34,7 @@
 - Année (année en cours lors du traitement)
   - Installation (en fonction de la localisation du copieur - Fichier CSV des imprimantes)
 #### Fichiers
-{Installation}_{Imprimante}_{AAAAMMJJ_HHMMSSSS}{Nom du fichier TIF}.pdf
+`{Installation}_{Imprimante}_{AAAAMMJJ_HHMMSSSS}_{Nom du fichier TIF}.pdf`
 
 ### Recherche de fichiers
 Le logiciel **Agent Ransack** sera utilisé pour la recherche dans le répertoire. Il est gratuit autant pour l'utilisation personnelle que commerciale (https://www.mythicsoft.com/agentransack/).
