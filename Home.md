@@ -4,7 +4,7 @@
 ### Configuration du serveur
 `PS> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine`
 ### Script de numérisation et copie de fichiers
-Le script **NumFactServ.ps1** se trouve dans le dossier ... du serveur de fichiers.
+Le script **NumFactServ.ps1** se trouve sur le serveur de fichiers dans le dossier défini par l'administrateur
 
 Il parcours le dossier partagé des imprimantes présentes dans le fichier CSV à la recherche de fichiers TIF. Chaque fichier trouvé est traité par le programme de reconnaissance de caractère (OCR) et est sauvegardé en PDF dans le bon dossier (année - installation).
 
@@ -12,7 +12,8 @@ Le fichier **Imprimantes.csv** contenant les imprimantes à traiter doit se trou
 Le dossier où se retrouveront les fichiers PDF créés est défini dans la variable **$Fact**.
 Le dossier des factures numérisées, défini en fonction du nom de modèle sur les copieurs, est défini dans la variable **$Mod**.
 
-## Script de nettoyage de l'historique
+### Script de nettoyage de l'historique
+À faire
 ### Tâches planifiées
 ## Configuration des imprimantes
 ### Configuration pour Toshiba e-Studio 357
@@ -32,7 +33,8 @@ Le dossier des factures numérisées, défini en fonction du nom de modèle sur 
 
 ## Nomenclature et recherche de fichiers
 ### Nomenclature
-À documenter.
+- Année
+-- Installation
 ### Recherche de fichiers
 Le logiciel **Agent Ransack** sera utilisé pour la recherche dans le répertoire. Il est gratuit autant pour l'utilisation personnelle que commerciale (https://www.mythicsoft.com/agentransack/).
 
