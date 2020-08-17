@@ -4,8 +4,16 @@
 ### Configuration du serveur
 `PS> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine`
 ### Script de numérisation et copie de fichiers
-### Script de nettoyage de l'historique
-## Tâches planifiées
+Le script **NumFactServ.ps1** se trouve dans le dossier ... du serveur de fichiers.
+
+Il parcours le dossier partagé des imprimantes présentes dans le fichier CSV à la recherche de fichiers TIF. Chaque fichier trouvé est traité par le programme de reconnaissance de caractère (OCR) et est sauvegardé en PDF dans le bon dossier (année - installation).
+
+Le fichier **Imprimantes.csv** contenant les imprimantes à traiter doit se trouver dans le même dossier que le script.
+Le dossier où se retrouveront les fichiers PDF créés est défini dans la variable **$Fact**.
+Le dossier des factures numérisées, défini en fonction du nom de modèle sur les copieurs, est défini dans la variable **$Mod**.
+
+## Script de nettoyage de l'historique
+### Tâches planifiées
 ## Configuration des imprimantes
 ### Configuration pour Toshiba e-Studio 357
 1. Aller sur la page de configuration
