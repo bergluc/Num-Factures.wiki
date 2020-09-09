@@ -7,7 +7,7 @@
 - Le script **NumFactServ.ps1** se trouve sur le serveur de fichiers dans le dossier défini par l'administrateur. Il parcours le dossier partagé des imprimantes présentes dans le fichier CSV à la recherche de fichiers TIF. Chaque fichier trouvé est traité par le programme de reconnaissance de caractère (OCR) et est sauvegardé en PDF dans le bon dossier (année - installation).
 - Le fichier **Imprimantes.csv**, contenant les imprimantes à traiter, doit se trouver dans le même dossier que le script. Il contient le nom de l'imprimante, l'installation où elle est installée et le chemin d'accès de son répertoire partagé.
 - Le dossier où se retrouveront les fichiers PDF créés est défini dans la variable **$Fact**.
-- Le dossier des factures numérisées, défini en fonction du nom de modèle sur les copieurs, est défini dans la variable **$Mod**.
+- Le dossier des factures numérisées, nommé en fonction du nom de modèle sur les copieurs, est défini dans la variable **$Mod**.
 ### Script de nettoyage de l'historique
 À faire
 ### Tâches planifiées
